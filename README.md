@@ -305,7 +305,7 @@ Gradle Wrapper:
 Клонирование:
 
 ```bash
-git clone https://github.com/treck-ee/deenet-keyboard.git
+git clone https://github.com/deenet-studio/deenet-keyboard.git
 ```
 
 Переход в проект:
@@ -401,7 +401,7 @@ DeeNet Keyboard появился как решение конкретной пр
 
 **DeeNet**
 
-GitHub: [@treck-ee](https://github.com/treck-ee)
+GitHub: [@deenet-studio](https://github.com/deenet-studio)
 
 Проект родился из реальной бытовой задачи: подключить русско-английскую физическую клавиатуру к телевизору на Android TV и получить полноценный русский ввод.
 
