@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeeNet Keyboard</string>
+    <string name="app_slogan">Кодируй — смело, Играй — умно!</string>
+    <string name="deenet_studio">DeeNet Studio</string>
+    
+    <string name="step_1_enable">ШАГ 1: Включите \'DeeNet\' в списке</string>
+    <string name="step_2_select">ШАГ 2: Выберите \'DeeNet\' основной</string>
+    <string name="setup_ready">✓ КЛАВИАТУРА АКТИВНА\nЕсли не пишет по-русски, выберите раскладку в пункте \'3\'</string>
+    
+    <string name="btn_settings">1. НАСТРОЙКИ КЛАВИАТУРЫ</string>
+    <string name="btn_choose">2. ВЫБРАТЬ DEENET</string>
+    <string name="btn_physical">3. НАСТРОИТЬ ФИЗИЧЕСКУЮ КЛАВУ</string>
+
+    <!-- Branding & Info -->
+    <string name="studio_mission_title">О DeeNet Studio</string>
+    <string name="studio_mission_text">DeeNet Studio — это экосистема проектов для тех, кто хочет понимать технологии, а не просто нажимать кнопки. Здесь знания становятся доступными каждому. Мы верим в маленькие ежедневные действия, которые превращаются в большие результаты.</string>
+
+    <string name="social_telegram">TELEGRAM</string>
+    <string name="social_website">WEBSITE</string>
+    <string name="social_support">ПОДДЕРЖКА</string>
+
+    <string name="url_telegram">https://t.me/deenetKeyboard</string>
+    <string name="url_website">https://deenet.com</string>
+    <string name="support_email">support@deenet.com</string>
+
+    <string name="copyright">© 2024 DeeNet Studio. Все права защищены.</string>
+    <string name="version">v1.3 Build: Professional</string>
+</resources>

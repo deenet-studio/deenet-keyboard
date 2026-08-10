@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeeNetKeyboard" parent="Theme.AppCompat">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorPrimaryDark">#1976D2</item>
+        <item name="colorAccent">#4CAF50</item>
+        <item name="android:windowBackground">#1a1a1a</item>
+        <item name="android:textColorPrimary">#ffffff</item>
+        <item name="android:textColorSecondary">#b0b0b0</item>
+        <item name="android:windowNoTitle">false</item>
+        <item name="android:windowActionBar">true</item>
+        
+        <!-- Для Android TV -->
+        <item name="android:focusable">true</item>
+        <item name="android:nextFocusDown">@id/toggleButton</item>
+        <item name="android:nextFocusUp">@id/toggleButton</item>
+    </style>
+
+    <style name="ButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <style name="TextViewStyle" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">#ffffff</item>
+    </style>
+</resources>

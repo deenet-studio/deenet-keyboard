@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DeeNet Studio Brand Palette -->
+    <color name="deenet_bg">#08080F</color>
+    <color name="deenet_bg_glass">#CC08080F</color> <!-- 80% opacity for main kbd background -->
+    <color name="deenet_accent_blue">#2196F3</color>
+    <color name="deenet_accent_purple">#9C27B0</color>
+    <color name="deenet_glass_bg">#1AFFFFFF</color>
+    <color name="deenet_glass_border">#33FFFFFF</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray_text">#888888</color>
+</resources>
